@@ -13,3 +13,10 @@ Save a snapshot with a short note:
 
 Upload the snapshot to GitHub:
 `git push`
+
+## Core Vocabulary
+**Repository (Repo):** A project folder that tracks your files and their entire edit history, living both on your PC and on GitHub (like a Google Drive folder with a built-in time machine).
+
+**Commit:** A saved snapshot of your project at a specific moment, labeled with a short note about what changed (like saving a checkpoint in a video game).
+
+**Push:** Uploading your saved local commits from VS Code up to GitHub so the website matches your computer (like syncing photos from your phone to the cloud).
