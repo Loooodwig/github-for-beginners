@@ -21,4 +21,4 @@ Upload the snapshot to GitHub:
 
 **Push:** Uploading your saved local commits from VS Code up to GitHub so the website matches your computer (like syncing photos from your phone to the cloud).
 
-(www.Gotchas.md)
+(Check out my Git and GitHub Gotchas)
