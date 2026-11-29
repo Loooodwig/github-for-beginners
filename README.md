@@ -20,3 +20,5 @@ Upload the snapshot to GitHub:
 **Commit:** A saved snapshot of your project at a specific moment, labeled with a short note about what changed (like saving a checkpoint in a video game).
 
 **Push:** Uploading your saved local commits from VS Code up to GitHub so the website matches your computer (like syncing photos from your phone to the cloud).
+
+Gotchas.md
